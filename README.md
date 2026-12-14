@@ -255,16 +255,6 @@ Hardware models are included in both MATLAB R2026a and R2024a formats.
 
 ---
 
-## 📈 Potential Improvements
-
-- Integral action in the LQR controller.
-- State estimation using an observer.
-- Experimental identification of mechanical parameters.
-- Further optimization of swing-up performance.
-- Improved robustness against modeling uncertainties.
-
----
-
 ## 📂 Technical Report
 
 [Read the Full Technical Report](Furuta_Pendulum_Report.docx)
