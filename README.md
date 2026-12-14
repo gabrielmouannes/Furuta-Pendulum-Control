@@ -22,6 +22,12 @@ Developed as part of **Control Systems Lab (ELE 443) at the Lebanese American Un
 
 ---
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gabrielmouannes/gabrielmouannes/main/furuta-swing-up.gif" width="350" alt="Furuta Pendulum Swing-Up">
+</p>
+
+
 ## ⚙️ Physical System
 
 The Furuta pendulum is a nonlinear, underactuated mechanical system consisting of:
